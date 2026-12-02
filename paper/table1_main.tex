@@ -1,0 +1,47 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Compliant relative to non-compliant stablecoin activity at the GENIUS dates}
+\label{tab:main}
+\small
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Volume} & \multicolumn{2}{c}{Transfers} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & Jump & Trend change & Jump & Trend change \\
+ & \footnotesize (\%) & \footnotesize (pp/month) & \footnotesize (\%) & \footnotesize (pp/month) \\
+\midrule
+\addlinespace[2pt]\multicolumn{5}{l}{\textit{Panel A: GENIUS signed into law}} \\
+All chains & \textbf{103}$^{***}$ & 11.6$^{***}$ & \textbf{53}$^{***}$ & \textbf{7.4}$^{***}$ \\
+ & \footnotesize (36) & \footnotesize (3.7) & \footnotesize (12) & \footnotesize (1.7) \\
+\addlinespace[3pt]
+Ethereum & 81$^{***}$ & 4.5 & $-$1 & \textbf{$-$5.4}$^{***}$ \\
+ & \footnotesize (28) & \footnotesize (3.6) & \footnotesize (3) & \footnotesize (0.7) \\
+\addlinespace[3pt]
+BNB Chain & 51$^{**}$ & \textbf{30.9}$^{***}$ & \textbf{80}$^{***}$ & 1.5 \\
+ & \footnotesize (22) & \footnotesize (5.4) & \footnotesize (20) & \footnotesize (2.7) \\
+\addlinespace[3pt]
+Polygon & $-$9 & 5.9 & $-$19$^{**}$ & $-$2.3 \\
+ & \footnotesize (14) & \footnotesize (3.6) & \footnotesize (7) & \footnotesize (2.2) \\
+\addlinespace[3pt]
+\addlinespace[2pt]\multicolumn{5}{l}{\textit{Panel B: GENIUS introduced}} \\
+All chains & 3 & \textbf{$-$19.7}$^{***}$ & 14 & \textbf{$-$17.0}$^{***}$ \\
+ & \footnotesize (13) & \footnotesize (3.2) & \footnotesize (8) & \footnotesize (1.8) \\
+\addlinespace[3pt]
+Ethereum & $-$24 & \textbf{$-$19.8}$^{***}$ & 0 & \textbf{$-$5.5}$^{***}$ \\
+ & \footnotesize (11) & \footnotesize (3.9) & \footnotesize (4) & \footnotesize (1.2) \\
+\addlinespace[3pt]
+BNB Chain & \textbf{72}$^{***}$ & $-$12.9 & $-$10 & \textbf{$-$19.9}$^{***}$ \\
+ & \footnotesize (27) & \footnotesize (6.3) & \footnotesize (9) & \footnotesize (2.7) \\
+\addlinespace[3pt]
+Polygon & $-$1 & 5.1 & 31 & 8.9 \\
+ & \footnotesize (15) & \footnotesize (5.7) & \footnotesize (25) & \footnotesize (7.4) \\
+\addlinespace[3pt]
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Weekly log ratio of compliant to non-compliant activity on the same chains; the October 2025 crash and chain-specific events are removed. Jump: level change at the date relative to the earlier trend. Trend change: change in monthly growth afterwards. Standard errors in parentheses (Newey-West, in percent via the delta method). Stars: Benjamini-Hochberg q $<$ 0.10 ($^{*}$), 0.05 ($^{**}$), 0.01 ($^{***}$). Bold: larger than at every placebo date. Panel B falls five weeks after MiCA became fully applicable; the two cannot be separated.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

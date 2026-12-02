@@ -1,0 +1,45 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Robustness of the main estimate (all chains, GENIUS signed into law)}
+\label{tab:robust}
+\small
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Volume} & \multicolumn{2}{c}{Transfers} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & Jump & Trend change & Jump & Trend change \\
+ & \footnotesize (\%) & \footnotesize (pp/month) & \footnotesize (\%) & \footnotesize (pp/month) \\
+\midrule
+\addlinespace[2pt]\multicolumn{5}{l}{\textit{Specification}} \\
+Baseline & \textbf{103}$^{***}$ & 11.6$^{***}$ & \textbf{53}$^{***}$ & \textbf{7.4}$^{***}$ \\
+ & \footnotesize (36) & \footnotesize (3.7) & \footnotesize (12) & \footnotesize (1.7) \\
+\addlinespace[3pt]
+With estimated market control & 102$^{***}$ & 11.8$^{***}$ & \textbf{48}$^{***}$ & \textbf{10.0}$^{***}$ \\
+ & \footnotesize (39) & \footnotesize (3.9) & \footnotesize (10) & \footnotesize (2.3) \\
+\addlinespace[3pt]
+Without BNB Chain & 79$^{***}$ & 4.2 & $-$3 & \textbf{$-$3.5}$^{***}$ \\
+ & \footnotesize (25) & \footnotesize (3.0) & \footnotesize (4) & \footnotesize (1.0) \\
+\addlinespace[3pt]
+Without USDe & \textbf{104}$^{***}$ & 10.9$^{***}$ & \textbf{54}$^{***}$ & \textbf{7.4}$^{***}$ \\
+ & \footnotesize (36) & \footnotesize (3.7) & \footnotesize (12) & \footnotesize (1.7) \\
+\addlinespace[3pt]
+Curved (quadratic) baseline trend & -- & 31.0$^{***}$ & -- & 19.6$^{***}$ \\
+\addlinespace[2pt]\multicolumn{5}{l}{\textit{Falsification: same issuer, other currency (Ethereum)}} \\
+USDC vs non-compliant USD & 82$^{***}$ & 4.4 & $-$1 & \textbf{$-$5.4}$^{***}$ \\
+ & \footnotesize (28) & \footnotesize (3.6) & \footnotesize (3) & \footnotesize (0.7) \\
+\addlinespace[3pt]
+EURC vs non-compliant USD & 12 & $-$2.3 & 3 & $-$11.9$^{**}$ \\
+ & \footnotesize (25) & \footnotesize (5.8) & \footnotesize (13) & \footnotesize (3.9) \\
+\addlinespace[3pt]
+EURC vs USDC & \textbf{$-$38} & $-$6.3 & 3 & $-$7.0 \\
+ & \footnotesize (14) & \footnotesize (5.6) & \footnotesize (14) & \footnotesize (4.4) \\
+\addlinespace[3pt]
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Baseline as in Table 1, Panel A. Market control: native-token transfer count. Leave-out rows re-estimate the model without that chain or coin. Curved trend: quadratic instead of linear baseline (stars on unadjusted p-values). EURC is issued by Circle like USDC but is euro-denominated. Standard errors in parentheses (Newey-West, in percent via the delta method). Stars: Benjamini-Hochberg q $<$ 0.10 ($^{*}$), 0.05 ($^{**}$), 0.01 ($^{***}$). Bold: larger than at every placebo date.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

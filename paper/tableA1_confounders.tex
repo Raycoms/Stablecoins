@@ -1,0 +1,60 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Confounders removed (coefficients)}
+\label{tab:confounders}
+\small
+\begin{tabular}{lcc}
+\toprule
+ & All stablecoins & Compl. vs non-compl. \\
+\midrule
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Ethereum, volume}} \\
+market (native transfers) & $-$0.03 (elasticity) & -- \\
+Oct 10 crash + aftermath & +51\%$^{***}$ & $-$12\% \\
+Pectra & $-$15\% & -- \\
+Fusaka + 60M gas & +35\%$^{**}$ & -- \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Ethereum, transfers}} \\
+market (native transfers) & 0.15 (elasticity) & -- \\
+Oct 10 crash + aftermath & +15\%$^{*}$ & +7\%$^{**}$ \\
+Pectra & $-$6\% & -- \\
+Fusaka + 60M gas & +12\% & -- \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{BNB Chain, volume}} \\
+market (native transfers) & 0.71$^{**}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & $-$16\% & $-$1\% \\
+Binance Alpha points farming & $-$28\% & +66\%$^{***}$ \\
+Lorentz + gas 1$\rightarrow$0.1 gwei & +226\% & -- \\
+Gas 0.1$\rightarrow$0.05 gwei & +42\% & -- \\
+0-fee: USDC in, USDT out & $-$24\% & $-$19\% \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{BNB Chain, transfers}} \\
+market (native transfers) & 0.51$^{***}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +8\% & +16\%$^{**}$ \\
+Binance Alpha points farming & $-$2\% & +104\%$^{***}$ \\
+Lorentz + gas 1$\rightarrow$0.1 gwei & +119\% & -- \\
+Gas 0.1$\rightarrow$0.05 gwei & +8\% & -- \\
+0-fee: USDC in, USDT out & $-$15\% & $-$17\%$^{*}$ \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Polygon, volume}} \\
+market (native transfers) & 0.22$^{**}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +16\%$^{**}$ & 0\% \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Polygon, transfers}} \\
+market (native transfers) & $-$0.29$^{***}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +9\%$^{*}$ & $-$17\%$^{***}$ \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Tron, volume}} \\
+market (native transfers) & 0.27 (elasticity) & -- \\
+Oct 10 crash + aftermath & +5\% & -- \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{Tron, transfers}} \\
+market (native transfers) & 0.31$^{***}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +1\% & -- \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{All chains, volume}} \\
+market (native transfers) & 0.45$^{***}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +30\%$^{***}$ & $-$2\% \\
+\addlinespace[2pt]\multicolumn{3}{l}{\textit{All chains, transfers}} \\
+market (native transfers) & 0.45$^{***}$ (elasticity) & -- \\
+Oct 10 crash + aftermath & +7\% & +9\% \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Level effects of the confounder dummies (windows: during; steps: from the date on) and the market elasticity; stars on unadjusted p-values. All chains: only all-chain confounders, since chains are cleaned of their own first.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
